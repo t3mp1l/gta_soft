@@ -1,0 +1,49 @@
+# Byte-compiled / optimized
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+*_venv/
+
+# Build artifacts
+build/
+dist/
+release/
+*.spec.bak
+
+# Local runtime / user data
+db.json
+db.json.backup
+settings.json
+log.txt
+log.txt.old
+
+# Media & demo files (host on YouTube/Imgur, link from README)
+*.mp4
+*.avi
+*.rar
+*.zip
+
+# Frames / temp
+tmp/
+frames/
+
+# Screenshots — ignore all except the reference assets used by the matcher
+*.jpg
+*.jpeg
+*.png
+!src/assets/*.png
+
+# Original client spec (kept private)
+ТЗ.md
+
+# Stray empty file
+/ф
+
+# IDE
+.vscode/
+.idea/

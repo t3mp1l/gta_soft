@@ -1,0 +1,8 @@
+PyQt6>=6.6
+mss>=9.0
+opencv-python>=4.9
+easyocr>=1.7
+pydirectinput>=1.0.4
+rapidfuzz>=3.5
+numpy>=1.26
+pyinstaller>=6.3
